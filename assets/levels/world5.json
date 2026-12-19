@@ -1,0 +1,2478 @@
+[
+ {
+  "id": 81,
+  "world": 5,
+  "name": "First Masterwork",
+  "mode": "classic",
+  "cols": 7,
+  "rows": 7,
+  "preview": 12,
+  "tray": [
+   "roof",
+   "stairs",
+   "floor",
+   "column",
+   "chair",
+   "flower",
+   "clock",
+   "vase",
+   "fountain",
+   "tree",
+   "bush",
+   "rock"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "flower",
+    "c": 6,
+    "s": 1
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "stairs",
+    "c": 4,
+    "r": 1
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "k": "roof",
+    "c": 5
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "tree",
+    "c": 5
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "k": "chair",
+    "c": 1,
+    "r": 2,
+    "s": 1
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "flower",
+    "c": 6,
+    "s": 1
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "k": "vase",
+    "c": 6,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "k": "flower",
+    "c": 1,
+    "s": 1
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "world": 5,
+  "name": "Palace Gardens",
+  "mode": "room",
+  "cols": 7,
+  "rows": 7,
+  "preview": 12,
+  "wall": 4,
+  "floor": 6,
+  "tray": [
+   "bed",
+   "sofa",
+   "table",
+   "cabinet",
+   "lamp",
+   "shelf",
+   "rug",
+   "plant",
+   "painting",
+   "clock",
+   "tree",
+   "bush",
+   "path",
+   "fence"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "shelf",
+    "c": 2
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "painting",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "lamp",
+    "c": 6
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "shelf",
+    "c": 2
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "clock",
+    "c": 3
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "k": "plant",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "table",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "plant",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "table",
+    "c": 6
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "cabinet",
+    "c": 4,
+    "r": 1
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "sofa",
+    "c": 3,
+    "r": 3
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "bush",
+    "c": 4
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "world": 5,
+  "name": "Island Manor",
+  "mode": "color",
+  "cols": 7,
+  "rows": 7,
+  "preview": 13,
+  "tray": [
+   "bed",
+   "chair",
+   "table",
+   "lamp",
+   "shelf",
+   "tree",
+   "rock",
+   "water",
+   "fence",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "shelf",
+    "c": 6,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "shelf",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "shelf",
+    "c": 6,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "shelf",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "shelf",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "chair",
+    "c": 5,
+    "r": 1
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "lamp",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "k": "lamp",
+    "c": 6
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "chair",
+    "c": 4,
+    "r": 1
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "rock",
+    "c": 4
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "k": "chair",
+    "c": 3,
+    "r": 1
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "k": "table",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "k": "lamp",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "world": 5,
+  "name": "City Hall",
+  "mode": "speed",
+  "cols": 7,
+  "rows": 7,
+  "preview": 10,
+  "time": 93,
+  "tray": [
+   "sofa",
+   "chair",
+   "table",
+   "lamp",
+   "flower",
+   "painting",
+   "vase",
+   "fountain",
+   "tree",
+   "bush",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 6,
+    "y": 0,
+    "k": "vase",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "lamp",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "chair",
+    "c": 3,
+    "r": 1
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "chair",
+    "c": 3,
+    "r": 3
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "bush",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "fountain",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "bush",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "k": "lamp",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "world": 5,
+  "name": "Sky Citadel",
+  "mode": "classic",
+  "cols": 7,
+  "rows": 7,
+  "preview": 13,
+  "tray": [
+   "plant",
+   "flower",
+   "clock",
+   "fountain",
+   "tree",
+   "bush",
+   "rock",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 5,
+    "y": 0,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "plant",
+    "c": 6
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "k": "path",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "world": 5,
+  "name": "Grand Hotel",
+  "mode": "perfect",
+  "cols": 7,
+  "rows": 7,
+  "preview": 19,
+  "tray": [
+   "chair",
+   "table",
+   "shelf",
+   "rug",
+   "plant",
+   "flower",
+   "clock",
+   "fountain",
+   "tree",
+   "bush",
+   "water",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "bush",
+    "c": 3,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "cloud",
+    "c": 2,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "cloud",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "flower",
+    "c": 1,
+    "s": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "fountain",
+    "c": 6
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "plant",
+    "c": 2,
+    "s": 1
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "clock",
+    "c": 1,
+    "s": 1
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "k": "cloud",
+    "c": 1,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "k": "chair",
+    "c": 6,
+    "r": 3,
+    "s": 1
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "world": 5,
+  "name": "Riverside Villa",
+  "mode": "room",
+  "cols": 7,
+  "rows": 7,
+  "preview": 14,
+  "wall": 5,
+  "floor": 2,
+  "tray": [
+   "bed",
+   "sofa",
+   "chair",
+   "table",
+   "cabinet",
+   "lamp",
+   "shelf",
+   "rug",
+   "plant",
+   "flower",
+   "painting",
+   "clock",
+   "vase",
+   "fountain"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "clock",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "shelf",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "shelf",
+    "c": 5
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "clock",
+    "c": 3
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "clock",
+    "c": 5
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "flower",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "lamp",
+    "c": 2
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "k": "chair",
+    "c": 6,
+    "r": 1
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "vase",
+    "c": 3
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "chair",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "rug",
+    "c": 6
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "k": "table",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "cabinet",
+    "c": 4,
+    "r": 3
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "k": "rug",
+    "c": 4
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "world": 5,
+  "name": "Royal Library",
+  "mode": "classic",
+  "cols": 7,
+  "rows": 7,
+  "preview": 15,
+  "tray": [
+   "window",
+   "floor",
+   "column",
+   "sofa",
+   "lamp",
+   "rug",
+   "plant",
+   "flower",
+   "painting",
+   "clock",
+   "fountain",
+   "tree",
+   "rock"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "painting",
+    "c": 3
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "window",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "painting",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "window",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "painting",
+    "c": 2
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "window",
+    "c": 2
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "painting",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "column",
+    "c": 2,
+    "r": 1
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "plant",
+    "c": 4,
+    "s": 1
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "k": "column",
+    "c": 2,
+    "r": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "rug",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "flower",
+    "c": 5,
+    "s": 1
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "column",
+    "c": 2,
+    "r": 1
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "k": "clock",
+    "c": 2,
+    "r": 1
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "k": "rock",
+    "c": 5,
+    "s": 1
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "world": 5,
+  "name": "Harbour Palace",
+  "mode": "color",
+  "cols": 7,
+  "rows": 7,
+  "preview": 15,
+  "tray": [
+   "door",
+   "window",
+   "sofa",
+   "table",
+   "cabinet",
+   "lamp",
+   "plant",
+   "flower",
+   "vase",
+   "rock",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 1,
+    "k": "window",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "door",
+    "c": 6,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "door",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "window",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "k": "window",
+    "c": 6,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "lamp",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 2,
+    "k": "lamp",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 4,
+    "k": "rock",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "k": "flower",
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "world": 5,
+  "name": "Cloud Castle",
+  "mode": "speed",
+  "cols": 7,
+  "rows": 7,
+  "preview": 12,
+  "time": 105,
+  "tray": [
+   "sofa",
+   "chair",
+   "rug",
+   "painting",
+   "vase",
+   "fountain",
+   "tree",
+   "bush",
+   "water",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "bush",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "vase",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "chair",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "vase",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "k": "vase",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "bush",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 6,
+    "y": 6,
+    "k": "path",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "world": 5,
+  "name": "Museum Wing",
+  "mode": "classic",
+  "cols": 8,
+  "rows": 8,
+  "preview": 16,
+  "tray": [
+   "door",
+   "stairs",
+   "bridge",
+   "chair",
+   "table",
+   "lamp",
+   "flower",
+   "clock",
+   "vase",
+   "tree",
+   "bush",
+   "rock",
+   "water",
+   "path",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 1,
+    "y": 1,
+    "k": "clock",
+    "c": 0,
+    "r": 2,
+    "s": 1
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "vase",
+    "c": 6,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "chair",
+    "c": 5,
+    "s": 1
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "k": "tree",
+    "c": 6
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "k": "lamp",
+    "c": 5,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "bush",
+    "c": 1,
+    "s": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "bridge",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "flower",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "k": "clock",
+    "c": 4,
+    "s": 1
+   },
+   {
+    "x": 6,
+    "y": 6,
+    "k": "lamp",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "k": "rock",
+    "c": 2,
+    "s": 1
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "k": "lamp",
+    "c": 0,
+    "s": 1
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "world": 5,
+  "name": "Summer Palace",
+  "mode": "room",
+  "cols": 8,
+  "rows": 8,
+  "preview": 16,
+  "wall": 4,
+  "floor": 1,
+  "tray": [
+   "window",
+   "bed",
+   "sofa",
+   "chair",
+   "table",
+   "cabinet",
+   "lamp",
+   "shelf",
+   "plant",
+   "painting",
+   "vase",
+   "bush",
+   "rock",
+   "water",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "shelf",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "window",
+    "c": 6
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "shelf",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "painting",
+    "c": 4
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "window",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "sofa",
+    "c": 2
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "k": "plant",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "lamp",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "cabinet",
+    "c": 6
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "table",
+    "c": 4
+   },
+   {
+    "x": 7,
+    "y": 4,
+    "k": "rock",
+    "c": 3
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "bed",
+    "c": 2
+   },
+   {
+    "x": 1,
+    "y": 7,
+    "k": "plant",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "k": "table",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "k": "sofa",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 7,
+    "y": 7,
+    "k": "sofa",
+    "c": 6
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "world": 5,
+  "name": "Floating Abbey",
+  "mode": "perfect",
+  "cols": 8,
+  "rows": 8,
+  "preview": 20,
+  "tray": [
+   "plant",
+   "flower",
+   "clock",
+   "vase",
+   "fountain",
+   "bush",
+   "water",
+   "path",
+   "fence"
+  ],
+  "pieces": [
+   {
+    "x": 5,
+    "y": 0,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "bush",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "k": "bush",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "flower",
+    "c": 6
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "fountain",
+    "c": 2
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 7,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "k": "path",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "world": 5,
+  "name": "Opera House",
+  "mode": "color",
+  "cols": 8,
+  "rows": 8,
+  "preview": 16,
+  "tray": [
+   "window",
+   "roof",
+   "stairs",
+   "floor",
+   "balcony",
+   "table",
+   "cabinet",
+   "lamp",
+   "plant",
+   "flower",
+   "clock",
+   "fountain",
+   "bush",
+   "rock"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "stairs",
+    "c": 4,
+    "r": 1
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "k": "roof",
+    "c": 0,
+    "r": 1
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "k": "clock",
+    "c": 4,
+    "r": 3
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "lamp",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "lamp",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "rock",
+    "c": 4
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "k": "plant",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 2,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 5,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 6,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 7,
+    "y": 7,
+    "k": "balcony",
+    "c": 5,
+    "r": 2
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "world": 5,
+  "name": "Garden Estate",
+  "mode": "classic",
+  "cols": 8,
+  "rows": 8,
+  "preview": 16,
+  "tray": [
+   "window",
+   "roof",
+   "balcony",
+   "table",
+   "lamp",
+   "plant",
+   "vase",
+   "fountain",
+   "rock",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "roof",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "roof",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "roof",
+    "c": 3
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "table",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "k": "table",
+    "c": 6
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "table",
+    "c": 6
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "k": "table",
+    "c": 6
+   },
+   {
+    "x": 7,
+    "y": 1,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "lamp",
+    "c": 3,
+    "s": 1
+   },
+   {
+    "x": 7,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "k": "vase",
+    "c": 1,
+    "s": 1
+   },
+   {
+    "x": 7,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "k": "vase",
+    "c": 6,
+    "s": 1
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 7,
+    "y": 7,
+    "k": "path",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "world": 5,
+  "name": "Observatory",
+  "mode": "speed",
+  "cols": 8,
+  "rows": 8,
+  "preview": 14,
+  "time": 123,
+  "tray": [
+   "roof",
+   "column",
+   "bridge",
+   "balcony",
+   "chair",
+   "lamp",
+   "rug",
+   "flower",
+   "clock",
+   "vase",
+   "tree",
+   "bush",
+   "rock",
+   "water",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "flower",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "cloud",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "bush",
+    "c": 3
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "k": "flower",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "k": "tree",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "k": "lamp",
+    "c": 5
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "cloud",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 7,
+    "y": 5,
+    "k": "chair",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "k": "clock",
+    "c": 6,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "k": "bridge",
+    "c": 2,
+    "r": 1
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "k": "roof",
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "world": 5,
+  "name": "Lagoon Retreat",
+  "mode": "room",
+  "cols": 8,
+  "rows": 8,
+  "preview": 17,
+  "wall": 6,
+  "floor": 1,
+  "tray": [
+   "wall",
+   "window",
+   "bridge",
+   "bed",
+   "chair",
+   "table",
+   "shelf",
+   "rug",
+   "plant",
+   "flower",
+   "painting",
+   "clock",
+   "tree",
+   "bush",
+   "rock",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 1,
+    "y": 0,
+    "k": "window",
+    "c": 3
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "window",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "shelf",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "clock",
+    "c": 3
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "shelf",
+    "c": 4
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "k": "painting",
+    "c": 6
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "rug",
+    "c": 3
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "chair",
+    "c": 1,
+    "r": 2
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "rock",
+    "c": 5
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "table",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "flower",
+    "c": 5
+   },
+   {
+    "x": 7,
+    "y": 4,
+    "k": "rug",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "plant",
+    "c": 3
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "k": "plant",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "k": "bed",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "k": "chair",
+    "c": 1,
+    "r": 3
+   },
+   {
+    "x": 2,
+    "y": 7,
+    "k": "bed",
+    "c": 4,
+    "r": 1
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "k": "bed",
+    "c": 4,
+    "r": 3
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "world": 5,
+  "name": "Crown Pavilion",
+  "mode": "color",
+  "cols": 8,
+  "rows": 8,
+  "preview": 17,
+  "tray": [
+   "column",
+   "balcony",
+   "table",
+   "lamp",
+   "rug",
+   "plant",
+   "vase",
+   "tree",
+   "bush",
+   "rock"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "rug",
+    "c": 1
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "bush",
+    "c": 5
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "rug",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "lamp",
+    "c": 0
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "rug",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "rug",
+    "c": 1
+   },
+   {
+    "x": 7,
+    "y": 4,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "rug",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "vase",
+    "c": 6
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "k": "column",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "k": "rug",
+    "c": 1
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "k": "column",
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "world": 5,
+  "name": "Archive Tower",
+  "mode": "classic",
+  "cols": 8,
+  "rows": 8,
+  "preview": 18,
+  "tray": [
+   "bed",
+   "chair",
+   "table",
+   "cabinet",
+   "lamp",
+   "shelf",
+   "rug",
+   "plant",
+   "flower",
+   "vase",
+   "fountain"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "shelf",
+    "c": 3,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "shelf",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "shelf",
+    "c": 3,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "shelf",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "shelf",
+    "c": 3,
+    "r": 2
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "shelf",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "k": "shelf",
+    "c": 3,
+    "r": 2
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "k": "shelf",
+    "c": 0,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "chair",
+    "c": 5,
+    "r": 1
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "table",
+    "c": 5
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "lamp",
+    "c": 2,
+    "s": 1
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "chair",
+    "c": 6,
+    "r": 1
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "table",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "lamp",
+    "c": 4
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "k": "vase",
+    "c": 6,
+    "s": 1
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "k": "chair",
+    "c": 4,
+    "r": 1
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "k": "table",
+    "c": 1
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "k": "lamp",
+    "c": 0,
+    "s": 1
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "k": "flower",
+    "c": 3,
+    "s": 1
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "world": 5,
+  "name": "The Grand Design",
+  "mode": "perfect",
+  "cols": 8,
+  "rows": 8,
+  "preview": 20,
+  "tray": [
+   "chair",
+   "table",
+   "cabinet",
+   "lamp",
+   "shelf",
+   "rug",
+   "flower",
+   "clock",
+   "vase",
+   "fountain",
+   "tree",
+   "bush",
+   "rock",
+   "path",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 5,
+    "y": 0,
+    "k": "bush",
+    "c": 5,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "k": "tree",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "k": "clock",
+    "c": 3,
+    "r": 2,
+    "s": 1
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "vase",
+    "c": 2,
+    "s": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "chair",
+    "c": 2,
+    "r": 1,
+    "s": 1
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "bush",
+    "c": 4,
+    "s": 1
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "vase",
+    "c": 1,
+    "s": 1
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "fountain",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 6,
+    "y": 4,
+    "k": "lamp",
+    "c": 4,
+    "s": 1
+   },
+   {
+    "x": 7,
+    "y": 4,
+    "k": "flower",
+    "c": 6,
+    "s": 1
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "bush",
+    "c": 2
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "k": "cloud",
+    "c": 1,
+    "s": 1
+   }
+  ]
+ }
+]

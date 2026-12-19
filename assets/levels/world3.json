@@ -1,0 +1,1743 @@
+[
+ {
+  "id": 41,
+  "world": 3,
+  "name": "Twin Isles",
+  "mode": "classic",
+  "cols": 6,
+  "rows": 6,
+  "preview": 10,
+  "tray": [
+   "roof",
+   "stairs",
+   "column",
+   "flower",
+   "painting",
+   "tree",
+   "water"
+  ],
+  "pieces": [
+   {
+    "x": 2,
+    "y": 0,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "tree",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "roof",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "water",
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "world": 3,
+  "name": "Moon Lagoon",
+  "mode": "room",
+  "cols": 6,
+  "rows": 6,
+  "preview": 10,
+  "wall": 3,
+  "floor": 2,
+  "tray": [
+   "sofa",
+   "table",
+   "cabinet",
+   "lamp",
+   "plant",
+   "flower",
+   "painting",
+   "clock",
+   "rock",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "clock",
+    "c": 4
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "clock",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "painting",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "plant",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "table",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "lamp",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "rock",
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "world": 3,
+  "name": "Sky Garden",
+  "mode": "color",
+  "cols": 6,
+  "rows": 6,
+  "preview": 11,
+  "tray": [
+   "sofa",
+   "table",
+   "lamp",
+   "shelf",
+   "bush",
+   "path",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "path",
+    "c": 5
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "cloud",
+    "c": 4
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "path",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "lamp",
+    "c": 3
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "bush",
+    "c": 3
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "cloud",
+    "c": 4
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "world": 3,
+  "name": "Wizard Spire",
+  "mode": "speed",
+  "cols": 6,
+  "rows": 6,
+  "preview": 8,
+  "time": 69,
+  "tray": [
+   "roof",
+   "stairs",
+   "floor",
+   "column",
+   "lamp",
+   "rug",
+   "flower",
+   "rock",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 4,
+    "y": 0,
+    "k": "rock",
+    "c": 5
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "column",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "column",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "flower",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "stairs",
+    "c": 3,
+    "r": 1
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "roof",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "column",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "lamp",
+    "c": 2
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "column",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "world": 3,
+  "name": "Cascade Steps",
+  "mode": "classic",
+  "cols": 6,
+  "rows": 6,
+  "preview": 11,
+  "tray": [
+   "stairs",
+   "balcony",
+   "plant",
+   "flower",
+   "clock",
+   "rock",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "plant",
+    "c": 2
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "rock",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "world": 3,
+  "name": "River Crossing",
+  "mode": "perfect",
+  "cols": 6,
+  "rows": 6,
+  "preview": 14,
+  "tray": [
+   "door",
+   "roof",
+   "bridge",
+   "plant",
+   "flower",
+   "tree",
+   "bush",
+   "rock",
+   "water"
+  ],
+  "pieces": [
+   {
+    "x": 3,
+    "y": 0,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "bush",
+    "c": 6
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "tree",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "flower",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "bridge",
+    "c": 3,
+    "r": 1
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "flower",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "roof",
+    "c": 4
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "world": 3,
+  "name": "Coral Lagoon",
+  "mode": "room",
+  "cols": 6,
+  "rows": 6,
+  "preview": 12,
+  "wall": 3,
+  "floor": 6,
+  "tray": [
+   "bed",
+   "table",
+   "lamp",
+   "rug",
+   "plant",
+   "painting",
+   "clock",
+   "vase",
+   "bush",
+   "rock",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 1,
+    "y": 0,
+    "k": "painting",
+    "c": 2
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "painting",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "clock",
+    "c": 4
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "k": "plant",
+    "c": 3
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "plant",
+    "c": 6
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "lamp",
+    "c": 4
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "rock",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "table",
+    "c": 6
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "bush",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "bed",
+    "c": 0
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "world": 3,
+  "name": "Cloud Meadow",
+  "mode": "classic",
+  "cols": 6,
+  "rows": 6,
+  "preview": 12,
+  "tray": [
+   "vase",
+   "fountain",
+   "tree",
+   "bush",
+   "rock",
+   "fence",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "cloud",
+    "c": 5
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "bush",
+    "c": 5
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "cloud",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "vase",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "fountain",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "cloud",
+    "c": 6
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "bush",
+    "c": 4
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "world": 3,
+  "name": "Star Tower",
+  "mode": "color",
+  "cols": 6,
+  "rows": 6,
+  "preview": 12,
+  "tray": [
+   "roof",
+   "column",
+   "plant",
+   "flower",
+   "clock",
+   "fountain",
+   "tree",
+   "bush",
+   "rock"
+  ],
+  "pieces": [
+   {
+    "x": 5,
+    "y": 0,
+    "k": "rock",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "tree",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "column",
+    "c": 5
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "column",
+    "c": 5
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "roof",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "bush",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "column",
+    "c": 5
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "column",
+    "c": 5
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "rock",
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "world": 3,
+  "name": "Misty Terraces",
+  "mode": "speed",
+  "cols": 6,
+  "rows": 6,
+  "preview": 9,
+  "time": 75,
+  "tray": [
+   "stairs",
+   "bridge",
+   "plant",
+   "flower",
+   "painting",
+   "rock",
+   "water",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "k": "rock",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "plant",
+    "c": 5
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "stairs",
+    "c": 4,
+    "r": 2
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "water",
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "world": 3,
+  "name": "Ferry Isles",
+  "mode": "classic",
+  "cols": 6,
+  "rows": 6,
+  "preview": 12,
+  "tray": [
+   "window",
+   "roof",
+   "bridge",
+   "flower",
+   "painting",
+   "vase",
+   "fountain",
+   "tree",
+   "bush",
+   "rock",
+   "water"
+  ],
+  "pieces": [
+   {
+    "x": 1,
+    "y": 0,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "tree",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "bridge",
+    "c": 5,
+    "r": 1
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "rock",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "bush",
+    "c": 1
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "vase",
+    "c": 5
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "roof",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "water",
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "world": 3,
+  "name": "Lily Lagoon",
+  "mode": "room",
+  "cols": 6,
+  "rows": 6,
+  "preview": 12,
+  "wall": 2,
+  "floor": 3,
+  "tray": [
+   "wall",
+   "window",
+   "bridge",
+   "table",
+   "lamp",
+   "rug",
+   "flower",
+   "painting",
+   "vase"
+  ],
+  "pieces": [
+   {
+    "x": 1,
+    "y": 0,
+    "k": "painting",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "window",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "painting",
+    "c": 4
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "flower",
+    "c": 4
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "vase",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "rug",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "lamp",
+    "c": 2
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "k": "flower",
+    "c": 3
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "k": "vase",
+    "c": 3
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "lamp",
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "world": 3,
+  "name": "Floating Orchard",
+  "mode": "perfect",
+  "cols": 6,
+  "rows": 6,
+  "preview": 16,
+  "tray": [
+   "flower",
+   "painting",
+   "clock",
+   "vase",
+   "rock",
+   "water",
+   "path",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "rock",
+    "c": 2
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "vase",
+    "c": 3
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "k": "path",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "flower",
+    "c": 2
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "path",
+    "c": 5
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "k": "path",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "vase",
+    "c": 3
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "world": 3,
+  "name": "Beacon Spire",
+  "mode": "color",
+  "cols": 6,
+  "rows": 6,
+  "preview": 12,
+  "tray": [
+   "stairs",
+   "column",
+   "balcony",
+   "bed",
+   "lamp",
+   "rug",
+   "flower",
+   "tree",
+   "rock"
+  ],
+  "pieces": [
+   {
+    "x": 4,
+    "y": 0,
+    "k": "flower",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "column",
+    "c": 6
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "column",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "stairs",
+    "c": 4,
+    "r": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "column",
+    "c": 6
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "lamp",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "column",
+    "c": 6
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "rock",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "tree",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "lamp",
+    "c": 4
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "world": 3,
+  "name": "Waterfall Rise",
+  "mode": "classic",
+  "cols": 6,
+  "rows": 6,
+  "preview": 13,
+  "tray": [
+   "window",
+   "stairs",
+   "column",
+   "plant",
+   "flower",
+   "clock",
+   "vase",
+   "tree",
+   "rock",
+   "water"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "k": "tree",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "plant",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "rock",
+    "c": 0
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "vase",
+    "c": 5
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "world": 3,
+  "name": "Drift Isles",
+  "mode": "speed",
+  "cols": 6,
+  "rows": 6,
+  "preview": 10,
+  "time": 87,
+  "tray": [
+   "roof",
+   "floor",
+   "bridge",
+   "plant",
+   "flower",
+   "vase",
+   "tree",
+   "bush",
+   "rock",
+   "water",
+   "path"
+  ],
+  "pieces": [
+   {
+    "x": 3,
+    "y": 0,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "tree",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "tree",
+    "c": 3
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "bush",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "bridge",
+    "c": 1,
+    "r": 1
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "plant",
+    "c": 2
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "roof",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "rock",
+    "c": 3
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "flower",
+    "c": 1
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "world": 3,
+  "name": "Mirror Lagoon",
+  "mode": "room",
+  "cols": 6,
+  "rows": 6,
+  "preview": 13,
+  "wall": 2,
+  "floor": 5,
+  "tray": [
+   "window",
+   "floor",
+   "bed",
+   "lamp",
+   "plant",
+   "flower",
+   "painting",
+   "clock",
+   "vase",
+   "rock",
+   "water",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 1,
+    "y": 0,
+    "k": "painting",
+    "c": 3
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "window",
+    "c": 4
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "clock",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "window",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "bed",
+    "c": 5
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "vase",
+    "c": 5
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "k": "plant",
+    "c": 2
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "k": "vase",
+    "c": 5
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "rock",
+    "c": 4
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "k": "lamp",
+    "c": 4
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "flower",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "k": "rock",
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "world": 3,
+  "name": "Aurora Garden",
+  "mode": "color",
+  "cols": 6,
+  "rows": 6,
+  "preview": 13,
+  "tray": [
+   "plant",
+   "flower",
+   "vase",
+   "bush",
+   "rock",
+   "path",
+   "fence",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "rock",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "cloud",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "path",
+    "c": 1
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "vase",
+    "c": 6
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "k": "flower",
+    "c": 6
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "flower",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "flower",
+    "c": 0
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "k": "cloud",
+    "c": 6
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "vase",
+    "c": 6
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "flower",
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "world": 3,
+  "name": "Crystal Spire",
+  "mode": "classic",
+  "cols": 6,
+  "rows": 6,
+  "preview": 14,
+  "tray": [
+   "window",
+   "roof",
+   "stairs",
+   "column",
+   "plant",
+   "painting",
+   "tree",
+   "rock",
+   "water",
+   "cloud"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "rock",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "tree",
+    "c": 2
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "k": "cloud",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "k": "rock",
+    "c": 3
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "k": "column",
+    "c": 1
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "k": "column",
+    "c": 1
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "k": "stairs",
+    "c": 1,
+    "r": 1
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "roof",
+    "c": 2
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "k": "tree",
+    "c": 5
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "k": "column",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "k": "plant",
+    "c": 4
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "k": "rock",
+    "c": 2
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "k": "tree",
+    "c": 2
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "world": 3,
+  "name": "Hanging Terraces",
+  "mode": "perfect",
+  "cols": 6,
+  "rows": 6,
+  "preview": 18,
+  "tray": [
+   "wall",
+   "stairs",
+   "floor",
+   "flower",
+   "clock",
+   "vase",
+   "bush",
+   "rock",
+   "water"
+  ],
+  "pieces": [
+   {
+    "x": 0,
+    "y": 0,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "k": "flower",
+    "c": 1
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "k": "water",
+    "c": 4
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "k": "vase",
+    "c": 0
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "k": "bush",
+    "c": 4
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "k": "stairs",
+    "c": 5,
+    "r": 2
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "k": "rock",
+    "c": 0
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "k": "water",
+    "c": 1
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "k": "rock",
+    "c": 0
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "k": "flower",
+    "c": 3
+   }
+  ]
+ }
+]
