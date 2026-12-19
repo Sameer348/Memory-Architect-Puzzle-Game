@@ -30,5 +30,5 @@ The game is suitable for all ages. Because no personal information is collected,
 If this policy ever changes, the updated version will be included in an app update.
 
 9. Contact
-Questions about this policy can be sent through the contact details on the game's store listing page.
+Questions about this policy or your privacy can be sent by email to jaanzunair48@gmail.com.
 ''';
