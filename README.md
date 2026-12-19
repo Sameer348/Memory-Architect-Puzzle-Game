@@ -66,7 +66,7 @@ flutter analyze
 flutter test
 ```
 
-Ready to upload (APK, icons, short and full description): [`release/`](release/).
+Ready to upload (Play AAB, APK, icons, short and full description): [`release/`](release/).
 Store details: [`store/STORE_LISTING.md`](store/STORE_LISTING.md).
 Build and upload steps: [`RELEASE.md`](RELEASE.md).
 Privacy policy: [`store/legal/privacy_policy.pdf`](store/legal/privacy_policy.pdf).
