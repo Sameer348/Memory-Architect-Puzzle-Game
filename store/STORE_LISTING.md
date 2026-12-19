@@ -13,41 +13,13 @@
 Build from memories puzzle
 
 ## Google Play short description (≤ 80 chars)
-Observe a tiny 3D scene, remember it, then rebuild it from memory. No ads!
+See [`release/short_description.txt`](../release/short_description.txt).
 
 ## Promotional text (iOS, ≤ 170 chars)
 Look closely, remember every detail, then rebuild charming isometric homes, cities and floating islands from memory. 100 handcrafted levels, fully offline.
 
 ## Full description
-Can you rebuild what you just saw?
-
-Memory Architect is a calm, colourful memory puzzle. Each level shows you a little isometric scene – a cosy bedroom, a city street, a floating island. Study it, then the scene disappears and you rebuild it from memory: pick each object, place it on the right tile, turn it the right way and paint it the right colour. When you are done, compare your build with the original and earn up to three stars.
-
-OBSERVE → REMEMBER → BUILD → COMPLETE → UNLOCK
-
-FEATURES
-• 100 handcrafted levels across 5 worlds: Miniature Homes, Colorful City, Fantasy Islands, Grand Architecture and Master Architect
-• 6 ways to play: Classic Memory, Speed Architect, Perfect Blueprint, Color Memory, Room Designer and Free Build
-• 30 charming building pieces – walls, roofs, bridges, fountains, furniture, trees and more
-• Place, move, rotate, paint, undo and redo with simple taps
-• Hints you earn by playing: reveal an object, take a quick peek, highlight a spot or reveal colours
-• Multi-stage masterpieces in the final world
-• A new Daily Challenge every day, with streaks
-• Free Build mode: design and save your own creations
-• Achievements, stars and coins earned only through gameplay
-• Gentle tutorial in the first levels
-• Original music and sound effects, with separate music and sound volume
-• Reduce-motion and vibration settings
-• Works on phones and tablets
-
-PRIVACY FIRST
-• Plays completely offline
-• No ads, no tracking, no analytics
-• No account or login
-• No in-app purchases
-• Your progress stays on your device
-
-Train your visual memory and spatial thinking, one tiny world at a time.
+See [`release/full_description.txt`](../release/full_description.txt).
 
 ## Keywords (iOS, ≤ 100 chars)
 memory,puzzle,build,isometric,brain,house,design,room,architect,offline,relax,city,island,blocks
